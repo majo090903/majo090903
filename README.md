@@ -81,7 +81,7 @@ A YOLOv7-based 60-class product-recognition pipeline with synthetic-data generat
 
 **28 November 2025**
 
-Worked with Team *Favorite AI* to design and prototype a content-based AI language-learning service. Contributed to the adaptive branching learning flow, quizzes, progress-state experience, and final solution presentation.
+Participated in team planning, prototyping, and the final solution presentation for a content-based AI language-learning service. The team prototype used adaptive branching learning paths, quizzes, and progress tracking.
 
 ### Excellence Award — SNU Energy New Industry Artificial Intelligence Hackathon
 
@@ -93,7 +93,7 @@ Built parts of the Python modelling and submission workflow for an industrial-en
 
 **21 July 2025**
 
-Developed a YOLOv7 product-recognition workflow covering 60 product classes, synthetic-data generation, stratified data preparation, five-camera inference fusion, and inventory-change tracking.
+Contributed to developing a team YOLOv7 product-recognition system covering 60 product classes. My work included synthetic-data generation, stratified data preparation, five-camera inference fusion, and inventory-change tracking.
 
 ### Excellence Award — 2025 AWS Solve-A-Thon
 
