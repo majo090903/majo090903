@@ -13,14 +13,14 @@
 ## 소개
 
 - 서울대학교 원자핵공학과 학부생
-- CAPP Lab 의료 인공지능 연구 인턴
+- CAPP Lab 의료 인공지능 연구 인턴(2024.11–2025.10)
 - 3차원 간 및 간 종양 CT 분할, nnU-Net 및 PyTorch 연구
 - Geant4 몬테카를로 방사선 수송 및 방사성핵종 선량평가
 - 한국어능력시험(TOPIK) 6급
 
 ## 주요 프로젝트
 
-### [BranchUp](https://github.com/weaversbrain-project/branchup) 및 [Pathflow](https://github.com/weaversbrain-project/pathflow)
+### BranchUp 및 Pathflow
 
 학습자의 목표, 질문 및 오답에 따라 학습 경로가 달라지는 인공지능 외국어 학습 서비스입니다. 모바일 중심 학습 흐름, 분기형 학습 경로, 퀴즈 및 진행 상태 기능을 구현했습니다.
 
