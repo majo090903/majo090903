@@ -1,0 +1,78 @@
+<div align="center">
+
+# Maria Jose Suarez Pinzon
+
+**Nuclear Engineering · Medical AI · Computational Dosimetry**
+
+Seoul National University undergraduate working across 3D medical-image analysis, Monte Carlo radiation transport, and reproducible machine-learning research.
+
+[한국어 프로필](README_KO.md) · [Research code](https://github.com/majo090903) · [Applied projects](https://github.com/altakori)
+
+</div>
+
+## Research interests
+
+- 3D liver and liver-tumor CT segmentation
+- Medical-image augmentation for small and low-contrast lesions
+- Geant4 Monte Carlo radiation transport and radionuclide dosimetry
+- Reproducible evaluation, validation, and scientific-computing workflows
+- Computer vision and applied machine learning for healthcare and engineering
+
+## Research experience
+
+### Medical AI Research Intern — CAPP Lab, Seoul National University
+
+**November 2024–October 2025**
+
+- Built and evaluated nnU-Net and PyTorch workflows for 3D liver and liver-tumor CT segmentation.
+- Worked on preprocessing, data-integrity checks, cross-validation, inference, quantitative evaluation, and visualization.
+- Developed lesion-aware 3D tumor copy-paste augmentation using real annotated tumor components and geometry/intensity constraints.
+- Connected medical-image segmentation with downstream computational-dosimetry research.
+
+### Geant4 and radionuclide dosimetry
+
+- Developed Monte Carlo simulations using an MRCP liver phantom and spherical tumor regions.
+- Compared Lu-177, Y-90, I-131, Re-188, and Ho-166 using mean dose, tumor-to-normal-liver ratio, dose-volume histograms, radial dose profiles, cross-fire fraction, and organ-at-risk dose.
+- Worked on geometry and source modelling, scoring, quality assurance, analysis, and reproducible simulation setup.
+
+## Conference papers
+
+Presented at the **2026 Institute of Electronics and Information Engineers (IEIE) Summer Conference**:
+
+1. **First author:** *Geant4 기반 MRCP 간 종양 팬텀에서 치료용 방사성핵종의 선량학적 비교* — Geant4-based dosimetric comparison of therapeutic radionuclides in an MRCP liver-tumor phantom.
+2. **Second author:** *CAPPYv1: 간 종양 분할을 위한 3차원 종양 복사-붙여넣기 증강 기법* — Lesion-aware 3D tumor copy-paste augmentation for liver-tumor segmentation.
+
+## Research skills
+
+| Area | Tools and methods |
+|---|---|
+| Medical imaging | 3D CT segmentation, liver and liver-tumor analysis, lesion-aware augmentation |
+| Machine learning | PyTorch, nnU-Net, YOLOv7, XGBoost, cross-validation, inference, evaluation |
+| Computational physics | Geant4, Monte Carlo radiation transport, medical dosimetry, DVH and radial-profile analysis |
+| Scientific computing | Python, C++, MATLAB, CMake, Git, data validation, visualization |
+
+## Selected research projects
+
+### [CAPPYv1](https://github.com/altakori/cappyv1)
+
+A 3D tumor copy-paste augmentation method for liver-tumor segmentation, designed as a training-time module compatible with nnU-Net and PyTorch.
+
+### [Tungsten Gamma Attenuation Benchmarks](https://github.com/majo090903/gamma)
+
+Geant4 C++ photon-attenuation benchmarks with deterministic simulation workflows, NIST XCOM comparisons, coefficient analysis, plotting, and validation.
+
+### [Vending-Machine Product Recognition](https://github.com/majo090903/vending-machine-product-recognition)
+
+A YOLOv7-based 60-class product-recognition pipeline with synthetic-data generation, multi-camera inference fusion, and inventory tracking.
+
+## Education and languages
+
+- **Seoul National University** — Undergraduate, Nuclear Engineering
+- **Spanish:** Native
+- **English:** Fluent
+- **Korean:** TOPIK Level 6
+- **French:** Low intermediate
+
+---
+
+I am especially interested in graduate research involving medical physics, medical imaging, computational dosimetry, scientific machine learning, and reproducible simulation.
