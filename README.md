@@ -18,6 +18,16 @@ Seoul National University undergraduate working across 3D medical-image analysis
 - Reproducible evaluation, validation, and scientific-computing workflows
 - Computer vision and applied machine learning for healthcare and engineering
 
+## Professional experience
+
+### Manager — New Energy Business Division, Hyundai Engineering & Construction
+
+**January 2026–Present**
+
+- Support technical and business analysis for nuclear and new-energy projects.
+- Review engineering, commercial, and project materials and turn them into decision-focused briefs and reports.
+- Connect nuclear-engineering knowledge with cross-functional research, information synthesis, and technical communication.
+
 ## Research experience
 
 ### Medical AI Research Intern — CAPP Lab, Seoul National University
@@ -64,6 +74,38 @@ Geant4 C++ photon-attenuation benchmarks with deterministic simulation workflows
 ### [Vending-Machine Product Recognition](https://github.com/majo090903/vending-machine-product-recognition)
 
 A YOLOv7-based 60-class product-recognition pipeline with synthetic-data generation, multi-camera inference fusion, and inventory tracking.
+
+## Awards and competition contributions
+
+### Excellence Award — 2025 DATA VENTURE Problem-Solving Challenge
+
+**28 November 2025**
+
+Worked with Team *Favorite AI* to design and prototype a content-based AI language-learning service. Contributed to the adaptive branching learning flow, quizzes, progress-state experience, and final solution presentation.
+
+### Excellence Award — SNU Energy New Industry Artificial Intelligence Hackathon
+
+**21 August 2025**
+
+Built parts of the Python modelling and submission workflow for an industrial-energy-data challenge and helped assemble and validate the final team submission.
+
+### Encouragement Award — University Deep-Learning Unmanned-Store Product-Recognition AI Competition
+
+**21 July 2025**
+
+Developed a YOLOv7 product-recognition workflow covering 60 product classes, synthetic-data generation, stratified data preparation, five-camera inference fusion, and inventory-change tracking.
+
+### Excellence Award — 2025 AWS Solve-A-Thon
+
+**22 January 2025**
+
+Contributed to team problem solving, AI/cloud solution development, AWS-based prototyping, and the final presentation.
+
+### Sponsored Company Award (42Maru) — 2024 SW-Centered University Digital Competition, AI Division
+
+**8 August 2024**
+
+Worked with Team *Isegye Idol* on developing and evaluating an AI model for detecting generated or fake speech.
 
 ## Education and languages
 
